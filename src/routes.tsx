@@ -31,4 +31,4 @@ export const router = createBrowserRouter([
   { path: "/wallet", Component: DigitalWallet },
   { path: "/notifications", Component: Notifications },
   { path: "/profile", Component: Profile },
-]);
+], { basename: '/cade-bus' });
