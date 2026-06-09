@@ -1,4 +1,4 @@
-import { createBrowserRouter } from "react-router";
+import { createHashRouter } from "react-router";
 import SplashScreen from "./screens/SplashScreen";
 import Onboarding1 from "./screens/Onboarding1";
 import Onboarding2 from "./screens/Onboarding2";
@@ -15,7 +15,7 @@ import DigitalWallet from "./screens/DigitalWallet";
 import Notifications from "./screens/Notifications";
 import Profile from "./screens/Profile";
 
-export const router = createBrowserRouter([
+export const router = createHashRouter([
   { path: "/", Component: SplashScreen },
   { path: "/onboarding-1", Component: Onboarding1 },
   { path: "/onboarding-2", Component: Onboarding2 },
@@ -31,4 +31,4 @@ export const router = createBrowserRouter([
   { path: "/wallet", Component: DigitalWallet },
   { path: "/notifications", Component: Notifications },
   { path: "/profile", Component: Profile },
-], { basename: '/cade-bus' });
+]);
